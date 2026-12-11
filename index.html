@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tufano Wash and Detailing | Cura e Protezione Auto a Marigliano (NA)</title>
+  <meta name="description" content="Centro professionale di lavaggio auto, veicoli da lavoro e car detailing a Marigliano (NA). Prenota online con Calendly." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__info">
+        <span>Via Aldo Moro 3, Marigliano (NA)</span>
+        <span class="dot">•</span>
+        <span>Lun–Ven 07:30–17:30 · Sab 07:00–18:00</span>
+      </div>
+      <div class="topbar__actions">
+        <a href="tel:+393928772618" class="topbar__link">Tel. 392 877 2618</a>
+        <span class="dot">•</span>
+        <a href="https://wa.me/393928772618" target="_blank" rel="noopener" class="topbar__link">WhatsApp Diretto</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Mega Menu -->
+  <header class="header" id="siteHeader">
+    <div class="container header__inner">
+      <a href="#hero" class="brand" aria-label="Tufano Wash and Detailing Home">
+        <img src="assets/img/logo-tufano.png" alt="Tufano Wash and Detailing" class="brand__logo" />
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Menu principale">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#hero" class="nav__link is-active">Home</a></li>
+
+          <!-- Mega Menu Trigger -->
+          <li class="nav__item nav__item--mega" id="megaMenuItem">
+            <button type="button" class="nav__link nav__trigger" id="megaMenuBtn" aria-expanded="false" aria-controls="megaMenuPanel">
+              Servizi
+              <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+
+            <!-- Mega Menu Panel -->
+            <div class="megamenu" id="megaMenuPanel" role="region" aria-label="Catalogo Servizi">
+              <div class="container megamenu__grid">
+                
+                <!-- Column 1: Lavaggio -->
+                <div class="megamenu__col">
+                  <div class="megamenu__col-header">
+                    <span class="badge-pill badge-pill--brand">Cura Quotidiana</span>
+                    <h3>Lavaggio Professionale</h3>
+                    <p>Pulizia rapida, sicura e accurata su prenotazione.</p>
+                  </div>
+                  <ul class="megamenu__links">
+                    <li>
+                      <a href="#servizi" class="mega-card-link" data-filter="lavaggio">
+                        <span class="mega-icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+                        </span>
+                        <span>
+                          <strong>Lavaggio Auto</strong>
+                          <small>Esterni e interni con prodotti neutri (da ~45 min)</small>
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#servizi" class="mega-card-link" data-filter="lavaggio">
+                        <span class="mega-icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 17h4V5H2v12h3"/><path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5v8h1"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
+                        </span>
+                        <span>
+                          <strong>Veicoli da Lavoro</strong>
+                          <small>Furgoni e mezzi commerciali igienizzati</small>
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#servizi" class="mega-card-link" data-filter="lavaggio">
+                        <span class="mega-icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                        </span>
+                        <span>
+                          <strong>Lavaggio Motore a Vapore</strong>
+                          <small>Sgrassatura sicura senza stress elettronico</small>
+                        </span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Column 2: Detailing Esterni & Protezione -->
+                <div class="megamenu__col">
+                  <div class="megamenu__col-header">
+                    <span class="badge-pill badge-pill--dark">Protezione &amp; Esterni</span>
+                    <h3>Car Detailing Avanzato</h3>
+                    <p>Correzione difetti e barriere protettive certificate.</p>
+                  </div>
+                  <ul class="megamenu__links">
+                    <li>
+                      <a href="#servizi" class="mega-card-link" data-filter="detailing">
+                        <span class="mega-icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </span>
+                        <span>
+                          <strong>PPF (Paint Protection Film)</strong>
+                          <small>Pellicola trasparente anti-pietrisco e graffi</small>
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#servizi" class="mega-card-link" data-filter="detailing">
+                        <span class="mega-icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </span>
+                        <span>
+                          <strong>Nanotecnologia</strong>
+                          <small>Protezione ceramica idrofobica a lunga durata</small>
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#servizi" class="mega-card-link" data-filter="detailing">
+                        <span class="mega-icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="9"/><line x1="12" y1="15" x2="12" y2="21"/><line x1="3" y1="12" x2="9" y2="12"/><line x1="15" y1="12" x2="21" y2="12"/></svg>
+                        </span>
+                        <span>
+                          <strong>Decontaminazione Auto &amp; Cerchi</strong>
+                          <small>Rimozione residui ferrosi, catrame e contaminanti</small>
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#servizi" class="mega-card-link" data-filter="detailing">
+                        <span class="mega-icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+                        </span>
+                        <span>
+                          <strong>Lucidatura Fari</strong>
+                          <small>Ripristino trasparenza e fascio luminoso</small>
+                        </span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Column 3: Interni & Vetri + CTA Card -->
+                <div class="megamenu__col">
+                  <div class="megamenu__col-header">
+                    <span class="badge-pill badge-pill--slate">Interni &amp; Comfort</span>
+                    <h3>Abitacolo &amp; Cristalli</h3>
+                    <p>Igienizzazione profonda e protezione solare.</p>
+                  </div>
+                  <ul class="megamenu__links">
+                    <li>
+                      <a href="#servizi" class="mega-card-link" data-filter="interni">
+                        <span class="mega-icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13v-3a5 5 0 0 1 10 0v3"/><path d="M5 13h14a2 2 0 0 1 2 2v4H3v-4a2 2 0 0 1 2-2z"/></svg>
+                        </span>
+                        <span>
+                          <strong>Pulizia Tappezzeria</strong>
+                          <small>Estrazione macchie su tessuti, pelle e alcantara</small>
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#servizi" class="mega-card-link" data-filter="interni">
+                        <span class="mega-icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+                        </span>
+                        <span>
+                          <strong>Oscuramento Vetri</strong>
+                          <small>Pellicole omologate anti-UV e privacy</small>
+                        </span>
+                      </a>
+                    </li>
+                  </ul>
+
+                  <div class="megamenu__promo">
+                    <p class="megamenu__promo-title">Non sai quale trattamento scegliere?</p>
+                    <p class="megamenu__promo-desc">Check-up gratuito della carrozzeria in sede a Marigliano.</p>
+                    <a href="#prenota" class="btn btn--primary btn--sm">Prenota Valutazione</a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </li>
+
+          <li class="nav__item"><a href="#perche-noi" class="nav__link">Perché Noi</a></li>
+          <li class="nav__item"><a href="#recensioni" class="nav__link">Recensioni</a></li>
+          <li class="nav__item"><a href="#contatti" class="nav__link">Contatti</a></li>
+        </ul>
+
+        <div class="nav__cta-mobile">
+          <a href="#prenota" class="btn btn--primary btn--full">Prenota Ora</a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#prenota" class="btn btn--primary">Prenota Online</a>
+        <button type="button" class="burger" id="mobileMenuBtn" aria-label="Apri menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow">
+            <span class="stars" aria-label="5 stelle su Google">★★★★★</span>
+            <span>Centro Autorizzato Labocosmetica &amp; Mafra · Marigliano (NA)</span>
+          </div>
+          <h1>La tua auto, trattata con precisione artigianale.</h1>
+          <p class="hero__lead">
+            Dal lavaggio rapido su appuntamento al car detailing avanzato con nanotecnologia, PPF e recupero tappezzeria. Puntualità certificata e cura maniacale per ogni dettaglio.
+          </p>
+          <div class="hero__cta-group">
+            <a href="#prenota" class="btn btn--primary btn--lg">Prenota il Lavaggio</a>
+            <a href="#servizi" class="btn btn--outline btn--lg">Esplora i Servizi</a>
+          </div>
+          <div class="hero__metrics">
+            <div class="metric">
+              <strong>~45 min</strong>
+              <span>Consegna lavaggio su prenotazione</span>
+            </div>
+            <div class="metric">
+              <strong>100%</strong>
+              <span>Prodotti certificati sicuri su vernici</span>
+            </div>
+            <div class="metric">
+              <strong>5.0 / 5</strong>
+              <span>Valutazione media clienti Google</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="visual-card">
+            <div class="visual-card__badge">Effetto Wow Garantito</div>
+            <div class="visual-card__showcase">
+              <div class="showcase-header">
+                <span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+                <small>Protocollo Tufano Wash &amp; Detailing</small>
+              </div>
+              <div class="showcase-body">
+                <div class="showcase-step">
+                  <span class="step-num">01</span>
+                  <div>
+                    <strong>Prelavaggio &amp; Decontaminazione</strong>
+                    <p>Rimozione sicura di residui ferrosi da cerchi e carrozzeria.</p>
+                  </div>
+                </div>
+                <div class="showcase-step">
+                  <span class="step-num">02</span>
+                  <div>
+                    <strong>Pulizia Interni &amp; Vapore</strong>
+                    <p>Igienizzazione tessuti, pelli e plastiche senza aloni.</p>
+                  </div>
+                </div>
+                <div class="showcase-step">
+                  <span class="step-num">03</span>
+                  <div>
+                    <strong>Sigillatura &amp; Finitura</strong>
+                    <p>Protezione idrofobica brillante effetto primo giorno.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="showcase-footer">
+                <span>Prenotazione online con Calendly</span>
+                <a href="#prenota">Scegli orario →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner Strip -->
+    <section class="partners" aria-label="Partner tecnici">
+      <div class="container partners__inner">
+        <span class="partners__label">Utilizziamo esclusivamente linee professionali:</span>
+        <div class="partners__logos">
+          <span class="partner-badge">LABOCOSMETICA</span>
+          <span class="partner-badge">MA-FRA PROFESSIONAL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Catalog with Clean Filter Tabs -->
+    <section class="section section--gray" id="servizi">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">I Nostri Servizi</span>
+            <h2>Soluzioni su misura per ogni esigenza</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filtra servizi">
+            <button type="button" class="filter-tab is-active" data-filter="all">Tutti i servizi</button>
+            <button type="button" class="filter-tab" data-filter="lavaggio">Lavaggio</button>
+            <button type="button" class="filter-tab" data-filter="detailing">Detailing &amp; Protezione</button>
+            <button type="button" class="filter-tab" data-filter="interni">Interni &amp; Vetri</button>
+          </div>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <article class="service-card" data-category="lavaggio">
+            <div class="service-card__top">
+              <span class="service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+              </span>
+              <span class="service-tag">Lavaggio</span>
+            </div>
+            <h3>Lavaggio Auto</h3>
+            <p>Lavaggio esterno antigraffio e pulizia accurata dell'abitacolo con prenotazione dell'orario per zero attese.</p>
+            <div class="service-card__footer">
+              <span class="duration">⏱ ~45 min</span>
+              <a href="#prenota" class="card-link" data-service="Lavaggio Auto Completo">Prenota →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="lavaggio">
+            <div class="service-card__top">
+              <span class="service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 17h4V5H2v12h3"/><path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5v8h1"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
+              </span>
+              <span class="service-tag">Flotte &amp; Lavoro</span>
+            </div>
+            <h3>Veicoli da Lavoro</h3>
+            <p>Trattamento dedicato a furgoni e mezzi commerciali per mantenere l'immagine aziendale impeccabile e igienizzata.</p>
+            <div class="service-card__footer">
+              <span class="duration">⏱ Su appuntamento</span>
+              <a href="#prenota" class="card-link" data-service="Veicoli da Lavoro">Prenota →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="detailing">
+            <div class="service-card__top">
+              <span class="service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </span>
+              <span class="service-tag">Detailing</span>
+            </div>
+            <h3>Nanotecnologia</h3>
+            <p>Rivestimento protettivo avanzato che dona gloss estremo, effetto autopulente e resistenza agli agenti atmosferici.</p>
+            <div class="service-card__footer">
+              <span class="duration">🛡️ Lunga durata</span>
+              <a href="#prenota" class="card-link" data-service="Consulenza Detailing & Nanotecnologia">Prenota →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="detailing">
+            <div class="service-card__top">
+              <span class="service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <span class="service-tag">Protezione</span>
+            </div>
+            <h3>PPF (Paint Protection Film)</h3>
+            <p>Pellicola poliuretanica trasparente autorigenerante per proteggere paraurti, cofano e fiancate da sassi e graffi.</p>
+            <div class="service-card__footer">
+              <span class="duration">🛡️ Massima difesa</span>
+              <a href="#prenota" class="card-link" data-service="Consulenza PPF">Prenota →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="interni">
+            <div class="service-card__top">
+              <span class="service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13v-3a5 5 0 0 1 10 0v3"/><path d="M5 13h14a2 2 0 0 1 2 2v4H3v-4a2 2 0 0 1 2-2z"/></svg>
+              </span>
+              <span class="service-tag">Interni</span>
+            </div>
+            <h3>Pulizia Tappezzeria</h3>
+            <p>Lavaggio ad estrazione e trattamento delicato di sedili in tessuto, pelle, cielo e moquette con igienizzazione.</p>
+            <div class="service-card__footer">
+              <span class="duration">✨ Abitacolo nuovo</span>
+              <a href="#prenota" class="card-link" data-service="Pulizia Tappezzeria">Prenota →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="interni">
+            <div class="service-card__top">
+              <span class="service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+              </span>
+              <span class="service-tag">Vetri</span>
+            </div>
+            <h3>Oscuramento Vetri</h3>
+            <p>Applicazione pellicole oscuranti omologate per ridurre il calore interno, proteggere dai raggi UV e aumentare la privacy.</p>
+            <div class="service-card__footer">
+              <span class="duration">📜 Omologato</span>
+              <a href="#prenota" class="card-link" data-service="Oscuramento Vetri">Prenota →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="detailing">
+            <div class="service-card__top">
+              <span class="service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+              </span>
+              <span class="service-tag">Detailing</span>
+            </div>
+            <h3>Lucidatura Fari</h3>
+            <p>Rigenerazione dei proiettori opacizzati o ingialliti con sigillatura protettiva per sicurezza notturna ed estetica.</p>
+            <div class="service-card__footer">
+              <span class="duration">💡 Visibilità +</span>
+              <a href="#prenota" class="card-link" data-service="Lucidatura Fari">Prenota →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="lavaggio">
+            <div class="service-card__top">
+              <span class="service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+              </span>
+              <span class="service-tag">Motore</span>
+            </div>
+            <h3>Lavaggio Motore a Vapore</h3>
+            <p>Pulizia mirata del vano motore con vapore secco controllato, sicura per cablaggi, centraline e plastiche.</p>
+            <div class="service-card__footer">
+              <span class="duration">💨 Vapore sicuro</span>
+              <a href="#prenota" class="card-link" data-service="Lavaggio Motore a Vapore">Prenota →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="detailing">
+            <div class="service-card__top">
+              <span class="service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <span class="service-tag">Detailing</span>
+            </div>
+            <h3>Decontaminazione Auto e Cerchi</h3>
+            <p>Eliminazione chimica e meccanica di particelle ferrose, resine e sporco ostinato da carrozzeria e cerchi in lega.</p>
+            <div class="service-card__footer">
+              <span class="duration">🧪 Superficie liscia</span>
+              <a href="#prenota" class="card-link" data-service="Decontaminazione Auto e Cerchi">Prenota →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section" id="perche-noi">
+      <div class="container why__grid">
+        <div class="why__content">
+          <span class="kicker">Perché Tufano Wash &amp; Detailing</span>
+          <h2>Non ci limitiamo a lavare auto: le riportiamo allo splendore del primo giorno.</h2>
+          <p>
+            Guidati dalla passione di Luigi e Gaetano, uniamo tecnica, prodotti professionali e rispetto assoluto per i tempi del cliente. Che si tratti del lavaggio settimanale o di un trattamento completo di detailing, ogni veicolo riceve un protocollo dedicato.
+          </p>
+          <ul class="check-list">
+            <li><strong>Zero attese in piazzale:</strong> prenoti l'orario online e iniziamo subito al tuo arrivo.</li>
+            <li><strong>Sicurezza sulle superfici:</strong> tecniche antigraffio e chimica selezionata Labocosmetica e Mafra.</li>
+            <li><strong>Consulenza trasparente:</strong> valutiamo lo stato reale dell'auto prima di consigliare un trattamento.</li>
+          </ul>
+        </div>
+        <div class="why__cards">
+          <div class="value-box">
+            <span class="value-box__num">01</span>
+            <h3>Puntualità Reale</h3>
+            <p>Organizzazione per fasce orarie per garantirti consegna rapida e precisa.</p>
+          </div>
+          <div class="value-box">
+            <span class="value-box__num">02</span>
+            <h3>Cura Sartoriale</h3>
+            <p>Attenzione a guarnizioni, cerchi, battute porta e finiture interne.</p>
+          </div>
+          <div class="value-box">
+            <span class="value-box__num">03</span>
+            <h3>Qualità Certificata</h3>
+            <p>Formazione continua e attrezzature dedicate al detailing professionale.</p>
+          </div>
+          <div class="value-box">
+            <span class="value-box__num">04</span>
+            <h3>Effetto "Wow"</h3>
+            <p>Risultati visibili al primo sguardo, sia su auto nuove che da rigenerare.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section section--gray" id="recensioni">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Dicono di Noi</span>
+            <h2>Recensioni verificate su Google</h2>
+          </div>
+          <div class="rating-pill">
+            <span class="stars">★★★★★</span>
+            <strong>Eccellente</strong> su Google
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p>"Luigi e Gaetano sono sinonimo di qualità assoluta. Servizio di livello, ragazzi gentilissimi e possibilità di prenotare il lavaggio dal sito che migliora ancora di più l'esperienza."</p>
+            <div class="review-card__author">
+              <span class="avatar">SE</span>
+              <div>
+                <strong>Simone Esposito</strong>
+                <small>Recensione Google</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p>"Personale molto gentile e veloce. Apprezzo molto la possibilità di prenotare il lavaggio. Mi presento con 2 minuti di anticipo ed iniziano subito a pulire l'auto, consegnata in 45 minuti circa."</p>
+            <div class="review-card__author">
+              <span class="avatar">ST</span>
+              <div>
+                <strong>Sebastiano Tartigro</strong>
+                <small>Recensione Google</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p>"Lavoro eseguito con professionalità e passione. Personale qualificato e puntuale, super consigliati per chi tiene davvero alla propria auto."</p>
+            <div class="review-card__author">
+              <span class="avatar">GE</span>
+              <div>
+                <strong>Giovanni Esposito</strong>
+                <small>Recensione Google</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section: Interactive Calendly-Style Widget -->
+    <section class="section" id="prenota">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div>
+            <span class="kicker">Prenota Online</span>
+            <h2>Prenota il tuo appuntamento</h2>
+            <p class="section-sub">Scegli il servizio, seleziona giorno e fascia oraria dal calendario interattivo oppure apri la vista Calendly dedicata.</p>
+          </div>
+        </div>
+
+        <div class="calendly-shell" id="calendlyWidget">
+          <!-- Left Column: Host & Service Details (Calendly Style) -->
+          <div class="calendly-sidebar">
+            <img src="assets/img/logo-tufano.png" alt="Tufano Wash & Detailing" class="calendly-logo" />
+            <span class="calendly-host">Tufano Wash &amp; Detailing</span>
+            <h3 id="calSelectedTitle">Lavaggio Auto Completo</h3>
+
+            <div class="calendly-meta">
+              <div class="cal-meta-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span id="calDuration">45 min</span>
+              </div>
+              <div class="cal-meta-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Via Aldo Moro 3, Marigliano (NA)</span>
+              </div>
+              <div class="cal-meta-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <span id="calSummaryDateTime">Seleziona giorno e ora</span>
+              </div>
+            </div>
+
+            <div class="cal-service-picker">
+              <label for="calServiceSelect">Cambia tipologia appuntamento:</label>
+              <select id="calServiceSelect">
+                <option value="Lavaggio Auto Completo" data-duration="45 min">Lavaggio Auto Completo (45 min)</option>
+                <option value="Veicoli da Lavoro" data-duration="60 min">Veicoli da Lavoro (60 min)</option>
+                <option value="Pulizia Tappezzeria" data-duration="Mezza giornata">Pulizia Tappezzeria</option>
+                <option value="Lucidatura Fari" data-duration="60 min">Lucidatura Fari (60 min)</option>
+                <option value="Lavaggio Motore a Vapore" data-duration="45 min">Lavaggio Motore a Vapore (45 min)</option>
+                <option value="Decontaminazione Auto e Cerchi" data-duration="90 min">Decontaminazione Auto e Cerchi (90 min)</option>
+                <option value="Consulenza Detailing & Nanotecnologia" data-duration="30 min">Consulenza Detailing &amp; Nanotecnologia</option>
+                <option value="Consulenza PPF" data-duration="30 min">Consulenza PPF (Paint Protection Film)</option>
+                <option value="Oscuramento Vetri" data-duration="Consulenza / Appuntamento">Oscuramento Vetri</option>
+              </select>
+            </div>
+
+            <div class="calendly-fallback-note">
+              <p>Preferisci l'apertura diretta su Calendly o hai bisogno di supporto immediato?</p>
+              <div class="calendly-fallback-links">
+                <a href="https://calendly.com/" target="_blank" rel="noopener" class="cal-ext-link">Apri Calendly in nuova scheda ↗</a>
+                <a href="https://wa.me/393928772618" target="_blank" rel="noopener" class="cal-ext-link">Scrivici su WhatsApp</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Step 1 Calendar + Time Slots / Step 2 Details -->
+          <div class="calendly-main">
+            <div class="calendly-badge-corner">Powered by <strong>Calendly</strong></div>
+
+            <!-- Step 1: Date & Time Selection -->
+            <div id="calStepOne" class="cal-step-one">
+              <div class="cal-calendar-pane">
+                <div class="cal-header">
+                  <button type="button" class="cal-nav-btn" id="calPrevMonth" aria-label="Mese precedente">‹</button>
+                  <strong id="calMonthLabel">Dicembre 2026</strong>
+                  <button type="button" class="cal-nav-btn" id="calNextMonth" aria-label="Mese successivo">›</button>
+                </div>
+                <div class="cal-weekdays">
+                  <span>LUN</span><span>MAR</span><span>MER</span><span>GIO</span><span>VEN</span><span>SAB</span><span>DOM</span>
+                </div>
+                <div class="cal-days" id="calDaysGrid"></div>
+                <div class="cal-timezone">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  <span>Ora dell'Europa centrale (Roma)</span>
+                </div>
+              </div>
+
+              <div class="cal-slots-pane">
+                <h4 id="calSelectedDayLabel">Seleziona una data</h4>
+                <div class="cal-slots-list" id="calSlotsList"></div>
+              </div>
+            </div>
+
+            <!-- Step 2: Confirm Details -->
+            <form id="calStepTwo" class="cal-step-two is-hidden">
+              <button type="button" class="cal-back-btn" id="calBackBtn">← Cambia data o orario</button>
+              <h4>Inserisci i tuoi dati per confermare</h4>
+              <div class="form-group">
+                <label for="calName">Nome e Cognome *</label>
+                <input type="text" id="calName" placeholder="Es. Marco Rossi" required />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="calPhone">Numero di Telefono / WhatsApp *</label>
+                  <input type="tel" id="calPhone" placeholder="Es. 333 1234567" required />
+                </div>
+                <div class="form-group">
+                  <label for="calCar">Modello Auto</label>
+                  <input type="text" id="calCar" placeholder="Es. Audi A3 / Fiat 500" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="calNotes">Note aggiuntive (opzionale)</label>
+                <input type="text" id="calNotes" placeholder="Es. Interno in pelle, presenza peli animali..." />
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">Conferma Prenotazione</button>
+            </form>
+
+            <!-- Step 3: Confirmation Screen -->
+            <div id="calStepThree" class="cal-step-three is-hidden">
+              <div class="cal-success-icon">✓</div>
+              <h3>Richiesta di prenotazione pronta!</h3>
+              <p id="calConfirmText"></p>
+              <div class="cal-confirm-actions">
+                <a href="#" id="calSendWhatsAppBtn" target="_blank" rel="noopener" class="btn btn--primary">Invia Conferma su WhatsApp</a>
+                <button type="button" class="btn btn--outline" id="calResetBtn">Nuova prenotazione</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contatti">
+    <div class="container footer__grid">
+      <div>
+        <img src="assets/img/logo-tufano.png" alt="Tufano Wash and Detailing" class="footer__logo" />
+        <p class="footer__desc">
+          Centro professionale di lavaggio auto e car detailing a Marigliano (NA). Passione, puntualità e protezione avanzata per la tua auto.
+        </p>
+      </div>
+
+      <div>
+        <h4>Dove Siamo &amp; Orari</h4>
+        <ul class="footer__list">
+          <li>Via Aldo Moro 3, 80034 Marigliano (NA)</li>
+          <li>Lun – Ven: 07:30 – 17:30</li>
+          <li>Sabato: 07:00 – 18:00</li>
+          <li>Domenica: Chiuso</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contatti Diretti</h4>
+        <ul class="footer__list">
+          <li><a href="tel:+393928772618">Tel: 392 877 2618</a></li>
+          <li><a href="mailto:info@tufanowashdetailing.it">info@tufanowashdetailing.it</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100066837303334" target="_blank" rel="noopener">Pagina Facebook Ufficiale</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <span>© 2026 Tufano Wash &amp; Detailing · P.IVA 08973661211</span>
+      <span>Proposta Concept UI Redesign</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
